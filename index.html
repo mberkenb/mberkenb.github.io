@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogum</title>
+  <style>
+    /* TASARIM AYARLARI */
+    :root {
+      --arka-plan: white;
+      --yazi-rengi: black;
+      --link-rengi: blue;
+      --font: "Times New Roman", times ,serif;
+      --yazi-boyutu: 17px;
+      --genislik: 700px;
+    }
+
+    body {
+      background: var(--arka-plan);
+      color: var(--yazi-rengi);
+      font-family: var(--font);
+      font-size: var(--yazi-boyutu);
+      line-height: 1.6;
+      max-width: var(--genislik);
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    a { color: var(--link-rengi); }
+    nav a { margin-right: 15px; }
+    article { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Blogum</h1>
+    <nav>
+      <a href="#yazilar">Yazılar</a>
+      <a href="#hakkimda">Hakkımda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="yazilar">
+      <h2>Yazılar</h2>
+
+      <!-- Yeni yazı için bu article bloğunu kopyala -->
+      <article>
+        <h3>İlk yazım</h3>
+        <small>1 Ocak 2027</small>
+        <p>Yazını buraya yaz.</p>
+      </article>
+    </section>
+
+    <section id="hakkimda">
+      <h2>Hakkımda</h2>
+      <p>Kendinden bahset.</p>
+    </section>
+  </main>
+
+</body>
+</html>
