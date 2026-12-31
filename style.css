@@ -1,9 +1,9 @@
 body { background: white; color: black; font-family: "Cormorant Garamond", serif;
-       font-size: 20px; line-height: 1.6; max-width: 700px; margin: 0 auto; padding: 20px; }
-header { text-align: center; margin-bottom: 50px; }
+       font-size: 20px; line-height: 1.6; max-width: 700px; margin: 0; padding: 40px 8%; }
+header { text-align: left; margin-bottom: 50px; }
 h1, h2, h3 { font-weight: 400; }
 h1 { font-size: 3rem; margin-bottom: 0; }
-h2 { font-style: italic; text-align: center; }
+h2 { font-style: italic; text-align: left; }
 a { color: black; }
-nav a { text-decoration: none; margin: 0 12px; }
+nav a { text-decoration: none; margin-right: 24px; }
 article { margin-bottom: 30px; }
